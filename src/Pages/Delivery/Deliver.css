@@ -1,0 +1,43 @@
+ /* .gift-hamper{
+    margin-top:   80px;
+    margin-left:  80px;
+    margin-right: 80px;
+   margin-bottom: 80px;
+}
+.pack{
+    margin-top: 50px;
+    font-size: 25px;
+    font-family:"Winky Sans", sans-serif;
+    color:  #a9802a;
+}
+.gift{
+    font-family: "Merienda", cursive;
+    font-size: 20px;
+
+}
+.view{
+    margin-left: 100px;
+    font-family: "Winky Sans", sans-serif;
+    
+} */
+.gift-hamper{
+    padding: 20px 0px 20px 20px;
+}
+.pack,.view,.gift,.del-emoji,.btn{
+    margin-top: 5%;
+    margin-left: 15%;
+}
+.view-more .btn{
+    border:1px solid #a9802a;
+    background-color: #f382c8;
+    color: #ffffff;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.view-more .btn :hover{
+    background-color: #a9802a;
+    color: #f382c8;
+}
+.hamper-img{
+    margin-left: 10%;
+}

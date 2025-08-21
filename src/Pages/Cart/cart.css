@@ -1,0 +1,10 @@
+.cart-list{
+    list-style: none;
+   
+}
+.cart-item{
+    /* margin: 0; */
+    border: 2px solid black; 
+    background-color: #fbecea;
+    /* padding: 2px; */
+}

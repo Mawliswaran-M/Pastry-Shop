@@ -1,0 +1,51 @@
+.row{
+  margin-top: 100px;
+}
+
+.cakepic{
+  margin-top: -60px;
+}
+  
+.cake-menu h2 {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+  
+.cake-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; 
+  gap: 40px;
+}
+  
+.cake-item {
+  box-shadow: #a9802a 0px 0px 12px;
+  /* border: 2px solid #f382c8; */
+  width:304px; 
+  box-sizing: border-box;
+  /* padding: 10px; */
+  text-align: center;
+} 
+/* .cake-menu :hover{
+ transform: translateY(-10px);
+} */
+.cake-name{
+  margin-left: 10px;
+  font-size: 22px;
+}
+/* .text-start{
+  width: 150px;
+} */
+.text-price{
+  font-size: large;
+  margin-left: 10px;
+   font-weight: 500;
+ }
+ .order{
+   border:1px solid #a9802a;
+   background-color: #f382c8;
+   color: #ffffff;
+   border-radius: 10px;
+   margin-bottom: 20px;
+   margin-right: 10px;
+ }

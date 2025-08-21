@@ -1,0 +1,39 @@
+.one{
+    margin: 50px;
+    margin-left: 100px;
+    margin-right: 100px ;
+}
+h3{
+    font-family: "Winky Sans", sans-serif;
+    color: #a9802a;
+}
+.para p{
+    margin-top: 50px;
+   width: 300px;
+}
+.para{
+    margin-top: 40px;
+
+}
+.para1,.para2{
+    margin-top: 50px;
+}
+.simg{
+    width: 500px;
+    /* border: 2px solid black; */
+    /* background-color: #a9802a; */
+}
+.know{
+    margin-top: 20px;
+}
+.know .know-btn{
+    border:1px solid #a9802a;
+    background-color: #f382c8;
+    color: #ffffff;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.view  :hover{
+    background-color: #ffffff;
+    color: #f382c8;
+}

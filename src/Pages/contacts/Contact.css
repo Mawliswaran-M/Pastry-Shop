@@ -1,0 +1,40 @@
+/* Contact.css */
+.contact-page {
+    background-color: #fbecea;
+    /* border-radius: 10px; */
+    padding: 30px;
+  }
+  
+  .contact-page h3 {
+    color: #a9802a;
+    font-family: "Winky Sans", sans-serif;
+  }
+  .contact-page h3 p{
+    font-size: 15px;
+  }
+  .contact-page form label {
+    font-weight: 500;
+  }
+  
+  .contact-page .btn-primary {
+    background-color: #d63384;
+    border-color: #d63384;
+  }
+  
+  .contact-page .btn-primary:hover {
+    background-color: #c02675;
+    border-color: #c02675;
+  }
+  
+  .contact-shop .h4p{
+    margin-top: 30px;
+    margin-left: 50px;
+  }
+  .contact-logo{
+    margin-top: 60px;
+    
+  }
+  .contact-logo .logo-img{
+    margin-left: 50px;
+  }
+  

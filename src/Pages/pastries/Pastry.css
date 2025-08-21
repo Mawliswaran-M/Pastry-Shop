@@ -1,0 +1,24 @@
+
+h2{
+    font-family:"Winky Sans", sans-serif;
+    
+    color:  #a9802a;
+}
+.cakedetail{
+    height: 340px;
+    background-color: #b6d5f5;
+    border: 2px solid #b6d5f5;;
+}
+.cakedesc{
+    margin-left: 20%;
+    margin-right: 20%;
+}
+p{
+    font-family: "Merienda", cursive;
+    font-size: 20px;
+}
+.cakepic{
+    top: 380px;
+   left: 80px;
+    position: absolute;
+}
